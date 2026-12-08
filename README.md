@@ -5,13 +5,13 @@ A Python-based Student Management System developed as a desktop application for 
 ## Project Information
 
 Details| Description
-Project Name| Student Management System
-Developer| Hemanth M
-Programming Language| Python 3
-Development Environment| Python IDLE / Visual Studio Code
-Application Type| Desktop Application
-Data Storage| JSON
-Project Category| BCA Portfolio Project
+•Project Name| Student Management System
+•Developer| Hemanth M
+•Programming Language| Python 3
+•Development Environment| Python IDLE / Visual Studio Code
+•Application Type| Desktop Application
+•Data Storage| JSON
+•Project Category| BCA Portfolio Project
 
 ## Features
 
