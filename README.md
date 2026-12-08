@@ -44,7 +44,7 @@ Student records are stored in students.json.
 
 ## Author
 
-Hemanth M.
+Hemanth M
 
 ## Project Type
 
