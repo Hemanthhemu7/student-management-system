@@ -1,136 +1,57 @@
-# Student Management System
+# Student Management System (Python)
 
-A Python-based Student Management System developed as a desktop application for managing student records efficiently. The application supports adding, viewing, searching, updating, and deleting student information with JSON-based data storage.
-
-## Project Information
-
-Details| Description
-- Project Name| Student Management System
-- Developer| Hemanth M
-- Programming Language| Python 3
-- Development Environment| Python IDLE / Visual Studio Code
-- Application Type| Desktop Application
-- Data Storage| JSON
-- Project Category| BCA Portfolio Project
+A command-line Student Management System built with Python 3 to add, view, search, update, and delete student records with JSON file persistence.
 
 ## Features
 
-- Add New Student Records
-- View All Student Records
-- Search Student Details
-- Update Student Marks
-- Delete Student Records
-- JSON File-Based Data Storage
-- Input Validation
-- Duplicate Student Prevention
-- Exception Handling
-- User-Friendly Menu Interface
+- Add new student records with duplicate-name prevention (case-insensitive)
+- View all saved student records in a clean numbered list
+- Search students by full or partial name (case-insensitive)
+- Update existing student marks with range validation (0–100)
+- Delete student records with confirmation prompt
+- Persistent JSON storage resolved relative to the script path (works from any working directory)
+- Safe UTF-8 file handling and exception handling
 
 ## Technologies Used
 
-- Python 3
-- Python IDLE
-- Visual Studio Code
-- JSON
-- File Handling
-- Functions
-- Lists and Dictionaries
-- Exception Handling
-
-## Development Environment
-
-This project is designed to be developed and executed on a laptop or desktop computer using professional Python development environments.
-
-## Supported Development Software:
-
-- Python IDLE
-- Visual Studio Code (VS Code)
-- PyCharm Community Edition
-
-## System Requirements
-
-- Windows / Linux / macOS
-- Python 3.x
-- Minimum 4 GB RAM recommended
-- Python-compatible code editor or IDE
-
-## Installation and Setup
-
-Step 1: Install Python
-
-Download and install Python 3 from the official website:
-
-https://www.python.org/downloads/
-
-During installation on Windows, enable the Add Python to PATH option.
-
-Step 2: Clone the Repository
-
-Open Command Prompt or the VS Code terminal and execute:
-
-git clone https://github.com/Hemanthhemu7/student-management-system.git
-
-Step 3: Open the Project Folder
-
-cd student-management-system
-
-Step 4: Open in Python IDLE
-
-1. Open Python IDLE.
-2. Select File → Open.
-3. Open "student_management.py".
-4. Select Run → Run Module or press F5.
-
-Alternative: Run Using VS Code
-
-1. Open Visual Studio Code.
-2. Open the project folder.
-3. Install the official Python extension.
-4. Open "student_management.py".
-5. Click Run Python File.
-
-Alternative: Run Using Terminal
-
-python student_management.py
+- Python 3 (standard library: `json`, `pathlib`)
+- JSON file storage
 
 ## Project Structure
 
+```text
 student-management-system/
-│
-├── student_management.py
+├── Student_Management.py
 ├── students.json
-├── README.md
-└── LICENSE
+├── LICENSE
+└── README.md
+```
 
-## Data Storage
+## Run Locally
 
-Student information is stored locally in "students.json".
+```bash
+git clone https://github.com/Hemanthhemu7/student-management-system.git
+cd student-management-system
+python Student_Management.py
+```
 
-The application uses JSON file handling to save and retrieve student records. This allows records to remain available after the program is closed.
+No external packages are required — Python 3.8 or newer is sufficient.
 
 ## Concepts Practiced
 
-- Python Fundamentals
-- Object-Oriented Programming Concepts (where applicable)
-- Conditional Statements
-- Loops
-- Functions
-- Lists and Dictionaries
-- File Handling
-- JSON Data Management
-- Exception Handling
-- Input Validation
+- Functions and modular program structure
+- Lists and dictionaries
+- Loops and conditional logic
+- File handling and JSON serialization
+- Input validation and exception handling
 
 ## Author
 
-Hemanth M
+**Hemanth M** — Final-year BCA Student, University of Mysore
 
-BCA Student | Python Developer
-
-## Project Type
-
-Academic Project | BCA Portfolio Project
+- GitHub: [github.com/Hemanthhemu7](https://github.com/Hemanthhemu7)
+- Portfolio: [hemanthhemu7.github.io](https://hemanthhemu7.github.io)
 
 ## License
 
-This project is intended for educational and learning purposes.
+This project is licensed under the [MIT License](LICENSE).
