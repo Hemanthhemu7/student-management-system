@@ -1,5 +1,7 @@
 # Student Management System (Python)
 
+[![CI](https://github.com/Hemanthhemu7/student-management-system/actions/workflows/ci.yml/badge.svg)](https://github.com/Hemanthhemu7/student-management-system/actions/workflows/ci.yml)
+
 A command-line Student Management System built with Python 3 to add, view, search, update, and delete student records with JSON file persistence.
 
 ## Features
@@ -21,6 +23,8 @@ A command-line Student Management System built with Python 3 to add, view, searc
 
 ```text
 student-management-system/
+├── .github/workflows/ci.yml
+├── tests/test_student_management.py
 ├── Student_Management.py
 ├── students.json
 ├── LICENSE
@@ -36,6 +40,13 @@ python Student_Management.py
 ```
 
 No external packages are required — Python 3.8 or newer is sufficient.
+
+## Run Tests
+
+```bash
+pip install pytest
+python -m pytest -v
+```
 
 ## Concepts Practiced
 
